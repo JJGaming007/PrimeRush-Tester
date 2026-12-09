@@ -65,7 +65,7 @@ def load_items(xlsx_path: str) -> tuple[dict, int]:
     skin_id_idx     = col('Skin ID')
     status_idx      = col('Status')
     visibility_idx  = col('Prime Rush Visibility')
-    acquisition_idx = col('Prime Rush Current Acquisitions')
+    acquisition_idx = col('Prime Rush Current Acquisition')
 
     def get(row, idx: int) -> str:
         if idx < len(row) and row[idx] is not None:
